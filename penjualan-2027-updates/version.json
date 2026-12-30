@@ -3,9 +3,9 @@
   "versionCode": 2,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2358995,
-  "sha256": "43f963b25ba5181bd2cd0e6d3116e20dfdc541efb64736fa27c7c508ca23ad43",
-  "releasedAt": "2026-12-30T20:01:59Z",
+  "size": 2365153,
+  "sha256": "360e860f58412935389e67d2097cab3b6bc915a8d28364f48ae0b5daafd3889e",
+  "releasedAt": "2026-12-30T23:19:03Z",
   "changelog": [
     "Scan foto resi: nama dan alamat pembeli terbaca otomatis",
     "Menu Retur dan Batal dengan dasbor nilai retur",
