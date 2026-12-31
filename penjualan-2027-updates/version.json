@@ -1,16 +1,13 @@
 {
-  "version": "1.1",
-  "versionCode": 2,
+  "version": "1.2",
+  "versionCode": 3,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2365153,
-  "sha256": "360e860f58412935389e67d2097cab3b6bc915a8d28364f48ae0b5daafd3889e",
-  "releasedAt": "2026-12-30T23:19:03Z",
+  "size": 2366001,
+  "sha256": "81c196b50c9f8fd7e97c61b72d02e55a31f039e1ba8d75eaa73b53abcbdcc9af",
+  "releasedAt": "2026-12-31T18:07:00Z",
   "changelog": [
-    "Scan foto resi: nama dan alamat pembeli terbaca otomatis",
-    "Menu Retur dan Batal dengan dasbor nilai retur",
-    "Pilihan kemasan 100 ml (Rp8.000) dan 1 liter (Rp80.000)",
-    "Peringatan pembeli sering retur dan daftar blacklist",
-    "Tab baru di Google Sheet: Retur 2027 dan Blacklist"
+    "Tombol Tes Kunci Gemini di Pengaturan untuk memeriksa kunci API berfungsi atau tidak",
+    "Perbaikan kecil dan penyegaran tampilan"
   ]
 }
