@@ -1,14 +1,14 @@
 {
-  "version": "1.3",
-  "versionCode": 4,
+  "version": "1.4",
+  "versionCode": 5,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2367613,
-  "sha256": "73fcc3bc36f9f4ccaefe685b3f29d1bd15781541ad1fcaebc2d742fc75bf4eee",
-  "releasedAt": "2026-12-31T18:18:16Z",
+  "size": 2368285,
+  "sha256": "352328658fb36c047f72379da9ce1a26d3a28371c489e22a1bd22d80e88bae5a",
+  "releasedAt": "2026-12-31T18:29:51Z",
   "changelog": [
-    "Pilihan model Gemini berupa dropdown yang diambil otomatis dari kunci API (tidak perlu hafal nama model)",
-    "Tombol Tes Kunci Gemini untuk memeriksa kunci berfungsi dan memilih model yang jalan",
-    "Tombol Muat Daftar untuk memperbarui daftar model"
+    "Tes Kunci Gemini tetap jalan walau daftar model gagal/kosong (langsung uji ke model, pindah model otomatis)",
+    "Pesan galat lebih jelas: kunci tidak valid, kuota penuh, atau model tidak ditemukan",
+    "Daftar model hanya menampilkan model yang bisa dipakai generateContent"
   ]
 }
