@@ -1,14 +1,16 @@
 {
-  "version": "1.4",
-  "versionCode": 5,
+  "version": "1.5",
+  "versionCode": 6,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2368285,
-  "sha256": "352328658fb36c047f72379da9ce1a26d3a28371c489e22a1bd22d80e88bae5a",
-  "releasedAt": "2026-12-31T18:29:51Z",
+  "size": 2371901,
+  "sha256": "e4b34f0451cf1cf1c90d17dffeaf3b55332e9e477f109cdc172b43d08f19b629",
+  "releasedAt": "2027-01-01T13:05:04Z",
   "changelog": [
-    "Tes Kunci Gemini tetap jalan walau daftar model gagal/kosong (langsung uji ke model, pindah model otomatis)",
-    "Pesan galat lebih jelas: kunci tidak valid, kuota penuh, atau model tidak ditemukan",
-    "Daftar model hanya menampilkan model yang bisa dipakai generateContent"
+    "Scan Resi Otomatis dengan kamera langsung — arahkan kamera ke label resi, tanpa menekan tombol jepret",
+    "Bunyi bip saat label terbaca dan kolom nama, alamat, nomor resi, serta ekspedisi terisi sendiri",
+    "Penghitung 3 detik dengan tombol Batal — data tersimpan otomatis setelahnya",
+    "Pakai BangunWeb AI (BW Hemat V2) — kunci API diisi sekali di Pengaturan, lebih hemat token",
+    "Scan Foto Resi dan isi manual tetap tersedia bila kamera kurang jelas"
   ]
 }
