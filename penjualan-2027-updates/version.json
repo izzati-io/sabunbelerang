@@ -1,15 +1,14 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
+  "version": "1.9",
+  "versionCode": 10,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2372501,
-  "sha256": "3603d11dc142913a6731dc4797fcc56575da414adcf2c0a9ae3bb605a3e0c443",
-  "releasedAt": "2027-01-01T13:37:35Z",
+  "size": 2372989,
+  "sha256": "b6bed69fcbb6f12b414c7bc3e42aef8e9f3de68bf8675a2fd2838aef9803c600",
+  "releasedAt": "2027-01-01T16:02:29Z",
   "changelog": [
-    "Blacklist kini berdasarkan ALAMAT, bukan nama pembeli — nama berbeda di alamat sama tetap terdeteksi",
-    "Retur/batal ke-2 kali di alamat yang sama otomatis masuk Daftar Blacklist tanpa perlu centang",
-    "Penulisan alamat yang berbeda tetap cocok (Jl./Jalan, RT 03/RT3, kode pos), tetapi nomor rumah/blok dan RT/RW berbeda tidak dianggap sama",
-    "Peringatan di formulir dan Daftar Blacklist menampilkan alamat"
+    "Tombol Cek Pembaruan di Pengaturan → Pembaruan Aplikasi",
+    "Menampilkan versi terpasang; bila ada versi baru, langsung muncul tombol Perbarui Sekarang",
+    "Bila sudah versi terbaru, muncul pemberitahuan bahwa aplikasi sudah terbaru"
   ]
 }
