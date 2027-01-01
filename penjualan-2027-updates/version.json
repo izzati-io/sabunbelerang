@@ -1,15 +1,15 @@
 {
-  "version": "1.7",
-  "versionCode": 8,
+  "version": "1.8",
+  "versionCode": 9,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2372021,
-  "sha256": "5d393c09061bf6766cb1d0242d0a7a9fea9b5fc651b57c908c3ccaa9e72951f5",
-  "releasedAt": "2027-01-01T13:25:31Z",
+  "size": 2372501,
+  "sha256": "3603d11dc142913a6731dc4797fcc56575da414adcf2c0a9ae3bb605a3e0c443",
+  "releasedAt": "2027-01-01T13:37:35Z",
   "changelog": [
-    "Scan resi lebih cepat — mode berpikir AI dimatikan, hasil uji turun dari ±4,5 detik menjadi ±1,3–2,8 detik dan token lebih hemat",
-    "Kamera langsung lebih responsif: gambar lebih ringan, lebih toleran tangan goyang dan ruangan redup, jeda baca lebih singkat",
-    "Bila kamera belum berhasil membaca, kamera/foto resi HP dibuka otomatis",
-    "Tetap memakai BangunWeb AI model hemat-v2 tanpa tombol jepret"
+    "Blacklist kini berdasarkan ALAMAT, bukan nama pembeli — nama berbeda di alamat sama tetap terdeteksi",
+    "Retur/batal ke-2 kali di alamat yang sama otomatis masuk Daftar Blacklist tanpa perlu centang",
+    "Penulisan alamat yang berbeda tetap cocok (Jl./Jalan, RT 03/RT3, kode pos), tetapi nomor rumah/blok dan RT/RW berbeda tidak dianggap sama",
+    "Peringatan di formulir dan Daftar Blacklist menampilkan alamat"
   ]
 }
