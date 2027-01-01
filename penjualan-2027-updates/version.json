@@ -1,16 +1,15 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
+  "version": "1.6",
+  "versionCode": 7,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2371901,
-  "sha256": "e4b34f0451cf1cf1c90d17dffeaf3b55332e9e477f109cdc172b43d08f19b629",
-  "releasedAt": "2027-01-01T13:05:04Z",
+  "size": 2372105,
+  "sha256": "963aa4dffd21efba48ceb79bce73f3049e6b8c093a0ea57f0b7472ff11356bcc",
+  "releasedAt": "2027-01-01T13:14:31Z",
   "changelog": [
-    "Scan Resi Otomatis dengan kamera langsung — arahkan kamera ke label resi, tanpa menekan tombol jepret",
-    "Bunyi bip saat label terbaca dan kolom nama, alamat, nomor resi, serta ekspedisi terisi sendiri",
-    "Penghitung 3 detik dengan tombol Batal — data tersimpan otomatis setelahnya",
-    "Pakai BangunWeb AI (BW Hemat V2) — kunci API diisi sekali di Pengaturan, lebih hemat token",
-    "Scan Foto Resi dan isi manual tetap tersedia bila kamera kurang jelas"
+    "Perbaikan scan resi otomatis — hasil baca AI sebelumnya terpotong sehingga selalu dianggap gagal; kini sudah terbaca utuh",
+    "Tombol jepret dihapus — kamera langsung membaca sendiri saat label terlihat",
+    "Kamera lebih toleran terhadap tangan sedikit goyang dan ruangan agak redup",
+    "Tetap memakai BangunWeb AI model hemat-v2; Scan Foto Resi dan isi manual tetap tersedia"
   ]
 }
