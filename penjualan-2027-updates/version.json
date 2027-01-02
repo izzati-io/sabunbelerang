@@ -1,15 +1,15 @@
 {
-  "version": "1.12",
-  "versionCode": 13,
+  "version": "1.13",
+  "versionCode": 14,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2373653,
-  "sha256": "c41a7948d9ffa6ac4ef5dd3be33869610a8c166c7b41bcf566d403e40f158496",
-  "releasedAt": "2027-01-02T10:17:44Z",
+  "size": 2374353,
+  "sha256": "72d9f7144af0f997e42bc0cb7484a3f35a5511f2929a29925e339140c56f8cce",
+  "releasedAt": "2027-01-02T10:32:02Z",
   "changelog": [
-    "Hasil scan kamera maupun foto resi tidak lagi tersimpan otomatis",
-    "Pengguna memilih dulu kemasan 100 ml atau 1 liter sebelum menyimpan",
-    "Nominal menyesuaikan pilihan kemasan; simpan tetap manual lewat tombol Simpan",
-    "Formulir manual dan koreksi data lama tetap memakai kemasan tersimpan"
+    "Label retur: nama & alamat pembeli diambil dari bagian Pengirim, bukan Penerima (toko sendiri)",
+    "Hasil scan/foto tidak pernah diisi dengan nama atau alamat toko sendiri",
+    "Nomor resi diambil dari dekat barcode; kode sortir seperti 340-2DPK08A ditolak",
+    "Label retur yang bagian Pengirim-nya buram dibiarkan kosong untuk dilengkapi manual"
   ]
 }
