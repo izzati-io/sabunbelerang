@@ -1,16 +1,15 @@
 {
-  "version": "1.11",
-  "versionCode": 12,
+  "version": "1.12",
+  "versionCode": 13,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2374229,
-  "sha256": "e296959895f3a524cf0065f09edb88282712c8ec86e7c7453d6ada1261ea7427",
-  "releasedAt": "2027-01-02T10:03:39Z",
+  "size": 2373653,
+  "sha256": "c41a7948d9ffa6ac4ef5dd3be33869610a8c166c7b41bcf566d403e40f158496",
+  "releasedAt": "2027-01-02T10:17:44Z",
   "changelog": [
-    "Baris retur di Google Sheet yang kolom ID-nya kosong/rusak (mis. diketik manual) tetap terbaca dan ID-nya diperbaiki otomatis",
-    "Nominal retur dihitung dari kolom Nominal bila kolom Jumlah kosong",
-    "Tab Retur otomatis menarik data terbaru dari Google Sheet saat dibuka",
-    "Tombol Tarik Ulang dari Google Sheet + peringatan bila skrip Apps Script masih versi lama",
-    "Riwayat retur aman saat balasan Sheet kosong/sebagian dan tanggal format lama terbaca"
+    "Hasil scan kamera maupun foto resi tidak lagi tersimpan otomatis",
+    "Pengguna memilih dulu kemasan 100 ml atau 1 liter sebelum menyimpan",
+    "Nominal menyesuaikan pilihan kemasan; simpan tetap manual lewat tombol Simpan",
+    "Formulir manual dan koreksi data lama tetap memakai kemasan tersimpan"
   ]
 }
