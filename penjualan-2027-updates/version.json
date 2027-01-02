@@ -1,14 +1,15 @@
 {
-  "version": "1.9",
-  "versionCode": 10,
+  "version": "1.10",
+  "versionCode": 11,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2372989,
-  "sha256": "b6bed69fcbb6f12b414c7bc3e42aef8e9f3de68bf8675a2fd2838aef9803c600",
-  "releasedAt": "2027-01-01T16:02:29Z",
+  "size": 2373685,
+  "sha256": "54e236393eb0141f2b2d00d8d59cccc7739b114b8df4439aaf4d500d74012fe3",
+  "releasedAt": "2027-01-02T09:50:17Z",
   "changelog": [
-    "Tombol Cek Pembaruan di Pengaturan → Pembaruan Aplikasi",
-    "Menampilkan versi terpasang; bila ada versi baru, langsung muncul tombol Perbarui Sekarang",
-    "Bila sudah versi terbaru, muncul pemberitahuan bahwa aplikasi sudah terbaru"
+    "Riwayat retur/batal tidak lagi terhapus saat balasan Google Sheet kosong atau tidak lengkap",
+    "Baris retur yang belum ada di Google Sheet dikirim ulang otomatis",
+    "Tanggal dari sel Sheet (termasuk format tanggal lama) dibaca dengan benar",
+    "Perbaikan validasi tanggal dan keamanan data lokal"
   ]
 }
