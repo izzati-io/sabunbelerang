@@ -1,15 +1,16 @@
 {
-  "version": "1.10",
-  "versionCode": 11,
+  "version": "1.11",
+  "versionCode": 12,
   "apkUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/Penjualan-2027.apk",
   "pageUrl": "https://izzati-io.github.io/sabunbelerang/penjualan-2027-updates/",
-  "size": 2373685,
-  "sha256": "54e236393eb0141f2b2d00d8d59cccc7739b114b8df4439aaf4d500d74012fe3",
-  "releasedAt": "2027-01-02T09:50:17Z",
+  "size": 2374229,
+  "sha256": "e296959895f3a524cf0065f09edb88282712c8ec86e7c7453d6ada1261ea7427",
+  "releasedAt": "2027-01-02T10:03:39Z",
   "changelog": [
-    "Riwayat retur/batal tidak lagi terhapus saat balasan Google Sheet kosong atau tidak lengkap",
-    "Baris retur yang belum ada di Google Sheet dikirim ulang otomatis",
-    "Tanggal dari sel Sheet (termasuk format tanggal lama) dibaca dengan benar",
-    "Perbaikan validasi tanggal dan keamanan data lokal"
+    "Baris retur di Google Sheet yang kolom ID-nya kosong/rusak (mis. diketik manual) tetap terbaca dan ID-nya diperbaiki otomatis",
+    "Nominal retur dihitung dari kolom Nominal bila kolom Jumlah kosong",
+    "Tab Retur otomatis menarik data terbaru dari Google Sheet saat dibuka",
+    "Tombol Tarik Ulang dari Google Sheet + peringatan bila skrip Apps Script masih versi lama",
+    "Riwayat retur aman saat balasan Sheet kosong/sebagian dan tanggal format lama terbaca"
   ]
 }
